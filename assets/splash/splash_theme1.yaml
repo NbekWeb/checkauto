@@ -1,0 +1,30 @@
+flutter_native_splash:
+  # Dark theme with blue accent
+  color: "#1a1a1a"
+  android_12:
+    color: "#1a1a1a"
+    icon_background_color: "#2196F3"
+  
+  # Logo configuration
+  image: assets/images/splash.png
+  
+  # Android specific
+  android: true
+  android_gravity: center
+  android_icon_background_color: "#2196F3"
+  
+  # iOS specific
+  ios: true
+  ios_content_mode: center
+  
+  # Web specific
+  web: false
+  
+  # Full screen mode
+  fullscreen: true
+  
+  # Dark mode support
+  dark_mode_color: "#0d1117"
+  android_12_dark:
+    color: "#0d1117"
+    icon_background_color: "#1976D2"

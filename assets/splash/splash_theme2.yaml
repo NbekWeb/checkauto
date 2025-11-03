@@ -1,0 +1,31 @@
+flutter_native_splash:
+  # Dark theme with gradient effect
+  color: "#0d1117"
+  android_12:
+    color: "#0d1117"
+    icon_background_color: "#161b22"
+  
+  # Logo configuration
+  image: assets/images/splash.png
+  
+  # Android specific
+  android: true
+  android_gravity: center
+  android_icon_background_color: "#161b22"
+  
+  # iOS specific
+  ios: true
+  ios_content_mode: center
+  
+  # Web specific
+  web: false
+  
+  # Full screen mode
+  fullscreen: true
+  
+  # Dark mode support with gradient-like colors
+
+  dark_mode_color: "#000000"
+  android_12_dark:
+    color: "#000000"
+    icon_background_color: "#21262d"
